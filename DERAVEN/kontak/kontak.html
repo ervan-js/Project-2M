@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Hubungi Deraven Digital Solutions untuk solusi web dan aplikasi terbaik">
+    <title>Kontak - Deraven Digital Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="kontak.css">
+    <link rel="stylesheet" href="animasi.css">
+    <link rel="shortcut icon" href="assets/favicon.svg" type="image/x-icon">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="#" class="nav-brand">
+                <div class="nav-logo">
+                    <img src="Logo.png" alt="Deraven Logo" width="32" height="32">
+                </div>
+                <h1 class="nav-title">DERAVEN</h1>
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <nav class="nav-links">
+                <a class="nav-link" href="/Home/index.html">Beranda</a>
+                <a class="nav-link" href="/About/about.html">Tentang Kami</a>
+                <a class="nav-link" href="/Project/produk.html">Layanan</a>
+                <a class="nav-link active" href="kontak.html">Kontak</a>
+            </nav>
+            
+            <div class="nav-cta">
+                <button class="btn btn-primary open-contact-modal">
+                    Hubungi Kami
+                </button>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav">
+            <div class="mobile-nav-header">
+                <div class="nav-brand">
+                    <div class="nav-logo">
+                        <img src="Logo.png" alt="Deraven Logo" width="24" height="24">
+                    </div>
+                    <h2 class="nav-title">DERAVEN</h2>
+                </div>
+                <button class="mobile-close-btn" aria-label="Close menu">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <div class="mobile-nav-links">
+                <a class="mobile-nav-link" href="index.html">Beranda</a>
+                <a class="mobile-nav-link" href="tentang.html">Tentang Kami</a>
+                <a class="mobile-nav-link" href="layanan.html">Layanan</a>
+                <a class="mobile-nav-link active" href="kontak.html">Kontak</a>
+                <button class="btn btn-primary mobile-cta open-contact-modal">
+                    Hubungi Kami
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-bg">
+            <div class="hero-content">
+                <div class="badge">Hubungi Kami</div>
+                <h2 class="hero-title">Ada Ide Digital?</h2>
+                <p class="hero-desc">
+                    Diskusikan ide digital Anda bersama tim kami. Kami siap membantu mewujudkannya dengan solusi terbaik.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container main-section">
+        <!-- Contact Cards -->
+        <section class="cards-grid">
+            <div class="info-card animate-on-scroll">
+                <div class="card-icon">
+                    <span class="material-symbols-outlined">location_on</span>
+                </div>
+                <div>
+                    <h3 class="card-title">Kantor Pusat</h3>
+                    <p class="card-text">
+                        Jln. Warkop Emak No. Kav 52-53,<br>
+                        Bandung, Indonesia 12190
+                    </p>
+                </div>
+            </div>
+            
+            <div class="info-card animate-on-scroll" style="animation-delay: 0.1s;">
+                <div class="card-icon">
+                    <span class="material-symbols-outlined">mail</span>
+                </div>
+                <div>
+                    <h3 class="card-title">Email Kami</h3>
+                    <p class="card-text">deraven24@gmail.com</p>
+                </div>
+            </div>
+            
+            <div class="info-card animate-on-scroll" style="animation-delay: 0.2s;">
+                <div class="card-icon">
+                    <span class="material-symbols-outlined">call</span>
+                </div>
+                <div>
+                    <h3 class="card-title">Telepon & WhatsApp</h3>
+                    <p class="card-text">+62 21 555 0123 (Office)</p>
+                    <p class="card-text">+62 812 3456 7890 (WhatsApp)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form & Map -->
+        <section class="contact-grid">
+            <div class="form-section">
+                <div class="section-header">
+                    <h2>Kirim Pesan</h2>
+                    <p>Silakan isi formulir di bawah ini untuk pertanyaan umum atau permintaan penawaran.</p>
+                </div>
+                
+                <form id="contactForm" class="flex flex-col gap-6">
+                    <div class="form-row">
+                        <label class="form-group">
+                            <span class="form-label">Nama Lengkap</span>
+                            <input class="form-input" id="name" name="name" type="text" placeholder="Masukkan nama Anda" required>
+                        </label>
+                        <label class="form-group">
+                            <span class="form-label">Alamat Email</span>
+                            <input class="form-input" id="email" name="email" type="email" placeholder="contoh@email.com" required>
+                        </label>
+                    </div>
+                    
+                    <label class="form-group">
+                        <span class="form-label">Subjek</span>
+                        <input class="form-input" id="subject" name="subject" type="text" placeholder="Hal yang ingin ditanyakan" required>
+                    </label>
+                    
+                    <label class="form-group">
+                        <span class="form-label">Pesan Anda</span>
+                        <textarea class="form-textarea" id="message" name="message" rows="5" placeholder="Tuliskan detail pesan Anda di sini..." required></textarea>
+                    </label>
+                    
+                    <button class="btn btn-primary submit-btn" type="submit">
+                        <span>Kirim Pesan</span>
+                        <span class="material-symbols-outlined">send</span>
+                    </button>
+                </form>
+            </div>
+            
+            <div class="map-container animate-on-scroll">
+                <div class="map-overlay"></div>
+                <div class="map-image" id="map">
+                    <!-- Map will be loaded via JavaScript -->
+                </div>
+                <div class="location-card">
+                    <div class="location-header">
+                        <span class="material-symbols-outlined text-primary">pin_drop</span>
+                        <span class="font-bold text-sm">Lokasi Kami</span>
+                    </div>
+                    <p class="text-xs">
+                        Kunjungi kantor kami untuk konsultasi langsung mengenai kebutuhan digital bisnis Anda.
+                    </p>
+                    <a class="location-link" href="https://maps.google.com/?q=Jl.+Jendral+Sudirman+Jakarta+Selatan" target="_blank">
+                        Buka di Google Maps
+                        <span class="material-symbols-outlined">open_in_new</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <div class="nav-logo">
+                            <img src="Logo.png" alt="Deraven Logo" width="24" height="24">
+                        </div>
+                        <h3 class="footer-heading">DERAVEN</h3>
+                    </div>
+                    <p class="card-text">
+                        Mitra transformasi digital terpercaya Anda. Kami membangun solusi website dan aplikasi yang inovatif untuk pertumbuhan bisnis.
+                    </p>
+                </div>
+                
+                <div class="footer-links-container">
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Perusahaan</h4>
+                        <a href="#">Lokasi</a>
+                         <a href="#">Portofolio</a>
+                         <a href="#">Tentang Kami</a>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Layanan</h4>
+                        <a class="footer-link" href="layanan.html#web">Web Development</a>
+                        <a class="footer-link" href="layanan.html#mobile">Mobile Apps</a>
+                        <a class="footer-link" href="layanan.html#design">UI/UX Design</a>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Sosial</h4>
+                        <a class="footer-link" href="https://linkedin.com" target="_blank">LinkedIn</a>
+                        <a class="footer-link" href="https://instagram.com" target="_blank">Instagram</a>
+                        <a class="footer-link" href="https://twitter.com" target="_blank">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">
+                    © 2024 Deraven Digital Solutions. All rights reserved.
+                </p>
+                <div class="legal-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div class="modal" id="contactModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Hubungi Kami</h3>
+                <button class="modal-close" aria-label="Close modal">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>Pilih metode kontak yang Anda inginkan:</p>
+                <div class="modal-options">
+                    <a href="tel:+62215550123" class="modal-option">
+                        <span class="material-symbols-outlined">call</span>
+                        <span>Telepon</span>
+                    </a>
+                    <a href="mailto:hello@deraven.com" class="modal-option">
+                        <span class="material-symbols-outlined">mail</span>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://wa.me/6281234567890" class="modal-option" target="_blank">
+                        <span class="material-symbols-outlined">chat</span>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast -->
+    <div class="toast" id="successToast">
+        <div class="toast-content">
+            <span class="material-symbols-outlined toast-icon">check_circle</span>
+            <span class="toast-message">Pesan berhasil dikirim!</span>
+        </div>
+    </div>
+
+    <script src="kontak.js"></script>
+</body>
+</html>

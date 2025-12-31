@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DERAVEN DIGITAL SOLUTIONS - Beranda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- Header -->
+        <header class="site-header">
+            <div class="container">
+                <div class="flex justify-between items-center">
+                    <!-- Logo dengan teks -->
+                    <div class="logo">
+                        <div class="logo-icon">
+                             <img src="Logo.png">
+                        </div>
+                        <div>
+                              <h2 class="brand-name">DERAVEN</h2>
+                        </div>
+                    </div>
+                    
+                    <div class="nav-desktop">
+                        <nav class="flex items-center gap-6">
+                            <a class="nav-link" href="index.html">Beranda</a>
+                            <a class="nav-link" href="/About/about.html">Tentang Kami</a>
+                            <a class="nav-link" href="/Project/produk.html">Layanan</a>
+                            <a class="nav-link" href="/kontak/kontak.html">Kontak</a>
+
+                        </nav>
+                        <button class="btn btn-primary btn-sm" id="contactBtn">
+                            <span>Hubungi Kami</span>
+                        </button>
+                    </div>
+                    
+                    <button class="menu-toggle" id="mobileMenuToggle">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            Solusi Digital Terdepan untuk Bisnis Anda
+                        </h1>
+                        <p class="hero-description">
+                            Mendorong pertumbuhan bisnis Anda melalui teknologi inovatif dan terpercaya. Kami membantu mentransformasi ide menjadi realitas digital.
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" id="learnMoreBtn">
+                                Pelajari Lebih Lanjut
+                            </button>
+                            <button class="btn btn-outline" id="portfolioBtn">
+                                Portofolio
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-frame">
+                            <div class="hero-bg-img" 
+                                 data-alt="Modern office team collaborating on digital project with laptops" 
+                                 style="background-image: url(Logo.png)">
+                            </div>
+                            <div class="hero-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values-section section-py">
+            <div class="container">
+                <div class="flex flex-col gap-6">
+                    <div class="section-header left-aligned">
+                        <span class="section-subtitle">Mengapa Memilih Kami</span>
+                        <h2 class="section-title">Nilai Inti Kami</h2>
+                    </div>
+                    
+                    <div class="grid-3">
+                        <div class="value-card">
+                            <div class="icon-box">
+                                <span class="material-symbols-outlined" style="font-size: 1.75rem;">lightbulb</span>
+                            </div>
+                            <h3 class="card-title">Inovasi</h3>
+                            <p class="card-text">
+                                Kami terus berinovasi untuk memberikan solusi teknologi terbaru yang relevan dengan perkembangan zaman.
+                            </p>
+                        </div>
+                        
+                        <div class="value-card">
+                            <div class="icon-box">
+                                <span class="material-symbols-outlined" style="font-size: 1.75rem;">verified_user</span>
+                            </div>
+                            <h3 class="card-title">Kepercayaan</h3>
+                            <p class="card-text">
+                                Integritas adalah fondasi kami. Kami membangun hubungan jangka panjang yang transparan dengan klien.
+                            </p>
+                        </div>
+                        
+                        <div class="value-card">
+                            <div class="icon-box">
+                                <span class="material-symbols-outlined" style="font-size: 1.75rem;">trending_up</span>
+                            </div>
+                            <h3 class="card-title">Hasil</h3>
+                            <p class="card-text">
+                                Fokus kami adalah memberikan dampak nyata dan terukur bagi pertumbuhan bisnis Anda.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section section-py">
+            <div class="container">
+                <div class="flex flex-col gap-6">
+                    <div class="services-header-row">
+                        <div>
+                            <span class="section-subtitle">Layanan Kami</span>
+                            <h2 class="section-title">Solusi Komprehensif</h2>
+                        </div>
+                        <a class="view-all-link" href="#" id="viewAllServices">
+                            Lihat Semua Layanan 
+                            <span class="material-symbols-outlined" style="font-size: 1rem;">arrow_forward</span>
+                        </a>
+                    </div>
+                    
+                    <div class="grid-3">
+                        <div class="service-card">
+                            <div class="service-img-wrap">
+                                <div class="service-bg" 
+                                     data-alt="Code on a computer screen representing web development" 
+                                     style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBu0JXxUySVgEPpFb4Mnyc1koVg9aj5aJM6XPYul6JYu7MfZkIk5ed_AgbUMPiv-Hshkc4-oVoiic6MuWdAPgyMiqRQRJpcwM-nhdGyTIJqdRyjDPgbr_FUlavQh5vRWPJ_TxATfBLBz6InJhDxFVL7u2dglKM_bWAt0uMB3HBflSv6ocIP-O2cR9yQW1eYi7o29sFsEQ9GjIMuk0ZWx3vz6mVhnZGQAXBfXL5_PckjxpedKFtxE2ltaop2ZeBWhKd5ZweZGliTd3o')">
+                                </div>
+                            </div>
+                            <div class="service-body">
+                                <h3 class="card-title">Web Development</h3>
+                                <p class="card-text">
+                                    Pengembangan website yang responsif, cepat, dan modern untuk meningkatkan kehadiran online Anda.
+                                </p>
+                                <span class="service-link-btn" data-service="web-dev">Detail Layanan</span>
+                            </div>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-img-wrap">
+                                <div class="service-bg" 
+                                     data-alt="Smartphone showing mobile app interface wireframes" 
+                                     style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCtJMFiwJwCzo0CIBjzmAOGEwZysxsrWjeLTln4opDnJvNAZ-DRKmzu5nfh-qH4JFZxWV_AxjigOc0rwq8iyz7qLOI72y0Xxl88pgZwcQBkXGRVL8B0Rn_5QjNBjR7Vx2f1lDNJ2UEQWITsTA2c5tXkzpcQAT4egKST3H0KbMFmy1NNk9UwQdlm6-4kdcJzwDimBe_z_RSxnROjA5ZA8cFrgNGS4khKPpcjjh7HbrBPcJSYzXQnYsb5Nf59QzFzeLWPZsOCTmMYUuo')">
+                                </div>
+                            </div>
+                            <div class="service-body">
+                                <h3 class="card-title">Mobile Apps</h3>
+                                <p class="card-text">
+                                    Pembuatan aplikasi mobile native (iOS & Android) yang intuitif dan kaya fitur.
+                                </p>
+                                <span class="service-link-btn" data-service="mobile-apps">Detail Layanan</span>
+                            </div>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-img-wrap">
+                                <div class="service-bg" 
+                                     data-alt="Two professionals discussing strategy over documents" 
+                                     style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBbFtcvJ0JQ58hejpRz6xbKMiIUyanLwT03bfBX2umuQBNdaKhbE5GNLT2wgo8oO_zdMZDd3-44recvfMaW9mj8MKTO_71LHwLeIOiwRWTQT1ahBdBBuUkJPfZeN5LU2YdyT9tFmRc4L_MySbNfJ0-0p9qXSA5G0O0KgxnK7v0xB_pE08ua3fTaX_GBqgLzvmL-3HynuIX0Ga-c4o3JD8FcZPFHjSOEaO5fqT-KdwN9UCyULFqj6KcXAqirVREdTp00NY0cbBgvyqE')">
+                                </div>
+                            </div>
+                            <div class="service-body">
+                                <h3 class="card-title">IT Consulting</h3>
+                                <p class="card-text">
+                                    Konsultasi strategis untuk merancang arsitektur IT yang efisien dan scalable.
+                                </p>
+                                <span class="service-link-btn" data-service="it-consulting">Detail Layanan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <h2>DERAVEN DIGITAL SOLUTIONS</h2>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">
+                            Mitra teknologi terpercaya untuk mentransformasi bisnis Anda ke era digital dengan solusi yang tepat guna dan inovatif.
+                        </p>
+                    </div>
+                    
+                    <div class="footer-links-container">
+                        <div class="footer-col">
+                            <h3>Perusahaan</h3>
+                            <a href="#">Lokasi</a>
+                            <a href="#">Portofolio</a>
+                            <a href="#">Tentang Kami</a>
+                        </div>
+                        
+                        <div class="footer-col">
+                            <h3>Layanan</h3>
+                            <a href="#" data-page="web-dev">Web Development</a>
+                            <a href="#" data-page="mobile-apps">Mobile Apps</a>
+                            <a href="#" data-page="cloud">Cloud Services</a>
+                        </div>
+                        
+                        <div class="footer-col">
+                            <h3>Legal</h3>
+                            <a href="#" data-page="privacy">Privacy Policy</a>
+                            <a href="#" data-page="terms">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-divider"></div>
+                
+                <div class="footer-bottom">
+                    <p id="copyrightYear">© 2023 DERAVEN DIGITAL SOLUTIONS. All rights reserved.</p>
+                    <div class="social-icons">
+                        <a class="social-link" href="#" data-social="linkedin">
+                            <span class="material-symbols-outlined" style="font-size: 1.25rem;">business_center</span>
+                        </a>
+                        <a class="social-link" href="#" data-social="instagram">
+                            <span class="material-symbols-outlined" style="font-size: 1.25rem;">photo_camera</span>
+                        </a>
+                        <a class="social-link" href="#" data-social="whatsapp">
+                            <span class="material-symbols-outlined" style="font-size: 1.25rem;">chat_bubble</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
